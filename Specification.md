@@ -26,3 +26,14 @@
 **pppanic** - panic button; works in either insert or noninsert mode; 
 
 *Saving in connected mode will upload the file to the server. In nonconnected mode, it will save the file with a secure timestamp embedded
+
+##Process Monitoring##
+
+
+
+##Compiling Code##
+
+
+##Server side##
+
+
