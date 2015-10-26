@@ -9,20 +9,20 @@
 
 ##Commands##
 
-;;vim go to the Vim cheat sheet.
+**;;vim** go to the Vim cheat sheet.
 
-;;help go to the exam tool cheat sheet
+**;;help** go to the exam tool cheat sheet
 
-;;b n go to the buffer for exam problem n (creating it if not there already)
+**;;b n** go to the buffer for exam problem n (creating it if not there already)
 
-;;rn compile (skip for interpreted languages) and run the code in the currently displayed buffer.
+**;;rn** compile (skip for interpreted languages) and run the code in the currently displayed buffer.
 
-;;eval evaluate mathematical expression in the current buffer (for mathematical problems, basically a syntax check)
+**;;eval** evaluate mathematical expression in the current buffer (for mathematical problems, basically a syntax check)
 
-;;sv save the current buffer*
+**;;sv** save the current buffer*
 
-;; sva save all exam problem buffers*
+**;;sva** save all exam problem buffers*
 
-pppanic panic button; works in either insert or noninsert mode; 
+**pppanic** panic button; works in either insert or noninsert mode; 
 
 *Saving in connected mode will upload the file to the server. In nonconnected mode, it will save the file with a secure timestamp embedded
