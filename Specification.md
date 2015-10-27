@@ -1,6 +1,7 @@
 ##Startup##
 
 * The student will be asked the server address, if any.
+    
     Where is the student going to get the server address from?
 
 * In the latter case, connected mode is set, and the exam problem statements are placed in a buffer. (In nonconnected mode, the instructor distributes paper copies of the exam.)
