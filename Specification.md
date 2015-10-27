@@ -5,13 +5,16 @@
     - Where is the student going to get the server address from?
 
 * In the latter case, connected mode is set, and the exam problem statements are placed in a buffer. (In nonconnected mode, the instructor distributes paper copies of the exam.)
-    How are we going to determine if we are in connected mode or not?
+    
+    - How are we going to determine if we are in connected mode or not?
 
 * In problems involving writing code that don't fit into our built-in cases, the startup code will download the required compilation/run commands in the connected case, or have the student input them (copied from the exam sheet) in the nonconnected case.
-    Are these compilation/run commands coming from the instructor or Vishal?
+    
+    - Are these compilation/run commands coming from the instructor or Vishal?
 
 * For math problems, the instructor may choose R (or whatever) to evaluate mathematical expressions instead of Python.
-    I'm guessing this will be stated in some file that instructors edit with specific instructions?
+    
+    - I'm guessing this will be stated in some file that instructors edit with specific instructions?
 
 
 * The startup will create the first two buffers, which will consist of a Vim cheat sheet and a cheat sheet for our tool's commands.
